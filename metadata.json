@@ -1,0 +1,6 @@
+{
+  "name": "FARM-SCI Connect",
+  "description": "Farmer-led Agricultural Research and Monitoring through Citizen Science Initiative — Every Farmer's Observation Matters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
